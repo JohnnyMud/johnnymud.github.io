@@ -96,7 +96,7 @@
           <div class="gantt-row">
             <span class="gantt-name">Village</span>
             <div class="gantt-track">
-              <i style="--start: 59; --end: 67"></i>
+              <i style="--start: 52; --end: 68"></i>
             </div>
           </div>
           <div class="gantt-row">
@@ -108,7 +108,13 @@
           <div class="gantt-row">
             <span class="gantt-name">Twist</span>
             <div class="gantt-track">
-              <i style="--start: 71; --end: 78"></i>
+              <i style="--start: 71; --end: 79"></i>
+            </div>
+          </div>
+          <div class="gantt-row">
+            <span class="gantt-name">BananaBread</span>
+            <div class="gantt-track">
+              <i style="--start: 80; --end: 84"></i>
             </div>
           </div>
         </div>
@@ -123,21 +129,75 @@
             <h3>Biofuels Technology Club</h3>
             <p>Undergraduate Researcher</p>
             <p class="meta">Aug 2023 – Dec 2024</p>
+            <p class="detail">
+              Spearheaded a research grant proposal focused on improving biodiesel
+              production efficiency that secured $5K in funding, enabling the launch
+              of a new research sub-team.
+            </p>
+            <p class="detail">
+              Researched algae-based biodiesel production and presented findings at
+              the BERC Energy Summit.
+            </p>
           </li>
           <li>
             <h3>Village Market</h3>
-            <p>Operations Associate Intern</p>
-            <p class="meta">Dec 2024 – Aug 2025</p>
+            <p>Operations Associate</p>
+            <p class="meta">May 2024 – Aug 2025</p>
+            <p class="detail">
+              Automated extraction of structured data from PDF invoices with Python,
+              streamlining retail management workflows and reducing manual data entry.
+            </p>
           </li>
           <li>
             <h3>Mercor</h3>
             <p>AI Model Evaluator</p>
             <p class="meta">Aug 2025 – Nov 2025</p>
+            <p class="detail">
+              Evaluated AI model responses, and developed evaluation rubrics and
+              criteria to measure model performance and ensure alignment with human
+              preferences and expert knowledge.
+            </p>
           </li>
           <li>
             <h3>Twist Bioscience</h3>
-            <p>Software Engineering Fellow</p>
+            <p>Software Engineer Fellow</p>
             <p class="meta">Dec 2025 – Jul 2026</p>
+            <p class="detail">
+              Developed production Python/FastAPI backends for DNA manufacturing
+              workflows, including an event-driven Kafka microservice that processed
+              manufacturing failures and orchestrated complex sample recovery logic
+              in collaboration with wet-lab operators.
+            </p>
+            <p class="detail">
+              Reduced quality control review service latency by 5× by using batching
+              and concurrency.
+            </p>
+            <p class="detail">
+              Engineered a data upload tool for lower environments, enabling engineers
+              to reproduce and validate workflows independently of wet-lab teams and
+              accelerating development and testing.
+            </p>
+          </li>
+          <li>
+            <h3>BananaBread AI</h3>
+            <p>Forward Deployed Engineer</p>
+            <p class="meta">Sep 2026 – Present</p>
+            <p class="detail">
+              Shipped a full-stack, LLM-powered social listening platform for a
+              leading online retailer, aggregating and categorizing consumer
+              sentiment and social media content across 5+ platforms to surface
+              emerging trends and inform marketing campaigns.
+            </p>
+            <p class="detail">
+              Developed an MCP server exposing structured product intelligence to AI
+              agents, enabling personalized shopping experiences and more informed
+              purchasing decisions.
+            </p>
+            <p class="detail">
+              Translated ambiguous client conversations into technical specifications
+              and scoped pilot projects, bridging customer needs with product and
+              engineering execution.
+            </p>
           </li>
         </ol>
       </section>
@@ -146,43 +206,25 @@
         <h2>Projects</h2>
         <article class="project">
           <h3>PriceWatch</h3>
+          <p class="meta">Python, FastAPI, SQLite, React, TypeScript, Gmail API</p>
           <p>
-            An AI-powered retail automation tool that uses TypeSafe to classify
-            incoming Gmail messages, identify supplier invoices, and filter out
-            irrelevant email.
-          </p>
-          <p>
-            PriceWatch automatically parses invoices, compares product prices
-            over time, flags increases, and routes uncertain cases for review—
-            reducing repetitive work and saving staff time. Built with Python,
-            SQLite, the Gmail API, FastAPI, React, TypeScript, and Vite.
+            Created a fullstack AI invoice classification pipeline that integrates
+            with businesses’ Gmail inboxes to automate manual invoice review and
+            detect supplier price increases to ensure margins don't drift.
           </p>
         </article>
         <article class="project">
-          <h3>AI Patient Calling</h3>
+          <h3>UC Berkeley Gym Occupancy Analytics</h3>
+          <p class="meta">Python, GCP, GitHub Actions, Pandas, Plotly Dash</p>
           <p>
-            Clinic staff pick a patient, start an outbound appointment-reminder
-            call handled by a Retell AI voice agent, and watch the transcript
-            stream in. If someone describes an emergency, the portal flags it
-            in real time.
+            Discovered an undocumented API endpoint by inspecting UC Berkeley's
+            gym occupancy page and automated a pipeline that polls it every 30
+            minutes, validating and storing 1,397 readings.
           </p>
-          <p class="meta">
-            <a
-              href="https://github.com/JohnnyMud/patient-calling-system"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Source</a
-            >
-          </p>
-        </article>
-        <article class="project">
-          <h3>Automated Campus Gym Occupancy Tracker</h3>
           <p>
-            Campus sensors only show live gym occupancy — once the count
-            changes, the history is gone. I built an automated data-collection
-            pipeline that scrapes and stores occupancy over time, then feeds a
-            Plotly Dash app deployed on Plotly Cloud so students can see trends
-            and plan around when it's busy.
+            Built an interactive dashboard featuring an occupancy heatmap
+            surfacing previously unavailable trends, such as a 4 to 6 PM peak at
+            72% capacity, helping students plan gym visits around busy times.
           </p>
           <p class="meta">
             <a
@@ -200,30 +242,15 @@
             >
           </p>
         </article>
-        <article class="project">
-          <h3>Odin Snake</h3>
-          <p>
-            A terminal Snake game written in Odin, compiled to WebAssembly.
-          </p>
-          <p class="meta">
-            WASD to move · R to replay ·
-            <a
-              href="https://github.com/JohnnyMud/odin-snake"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Source</a
-            >
-          </p>
-          <div class="snake-embed" id="snake-embed">
-            <iframe
-              src="snake/"
-              title="Odin Snake"
-              loading="lazy"
-              tabindex="0"
-            ></iframe>
-            <button type="button" class="snake-play">Click to play</button>
-          </div>
-        </article>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>Skills</h2>
+        <p>
+          Technical Skills: Python, TypeScript, SQL, PostgreSQL, FastAPI, Kafka,
+          SQLAlchemy, REST APIs, MCP, GCP, Docker, Git, GitHub Actions, Numpy,
+          Pandas, Scikit-learn, Matplotlib, Tableau
+        </p>
       </section>
 
       <section id="writing" class="section">
@@ -255,25 +282,6 @@
       </section>
     </main>
 
-    <script>
-      (function () {
-        const embed = document.getElementById("snake-embed");
-        if (!embed) return;
-        const iframe = embed.querySelector("iframe");
-        const play = embed.querySelector(".snake-play");
-        function activate() {
-          embed.classList.add("is-playing");
-          iframe.focus();
-        }
-        play.addEventListener("click", activate);
-        iframe.addEventListener("focus", function () {
-          embed.classList.add("is-playing");
-        });
-        iframe.addEventListener("blur", function () {
-          embed.classList.remove("is-playing");
-        });
-      })();
-    </script>
     <script type="module" src="assets/js/background.js"></script>
     <footer class="footer">
       <p>Johnny Mudawar · San Francisco</p>

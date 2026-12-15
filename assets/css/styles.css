@@ -253,6 +253,10 @@ a:focus-visible {
   margin: 0.15rem 0 0;
 }
 
+.timeline p.detail {
+  margin-top: 0.7rem;
+}
+
 .meta {
   margin: 0.2rem 0 0;
   color: var(--muted);
@@ -382,12 +386,12 @@ a:focus-visible {
   }
 
   .gantt-years {
-    grid-template-columns: 5.25rem repeat(7, 1fr);
+    grid-template-columns: 6.75rem repeat(7, 1fr);
     font-size: 0.65rem;
   }
 
   .gantt-row {
-    grid-template-columns: 5.25rem 1fr;
+    grid-template-columns: 6.75rem 1fr;
   }
 
   .hero {
